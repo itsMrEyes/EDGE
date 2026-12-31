@@ -1,0 +1,8 @@
+EDGE desktop packaging fixes
+- Removed stale package-lock.json (it did not describe the Electron project).
+- dist:win no longer runs a second nested npm install.
+- SETUP-EDGE.bat validates Node >= 22.22, installs dev dependencies, explicitly
+  installs the Electron binary if postinstall was skipped, builds, verifies EXE,
+  and writes SETUP-EDGE.log.
+- Electron sets process.cwd() to app.getAppPath() and NODE_ENV=production
+  before importing the Nitro server.
