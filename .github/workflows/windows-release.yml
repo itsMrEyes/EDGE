@@ -21,6 +21,9 @@ jobs:
           node-version: 22
           cache: npm
 
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
       - name: Build Windows x64 installer
         run: npm run dist:win
 
