@@ -21,7 +21,7 @@
     "format": "prettier --write .",
     "desktop": "electron .",
     "build:desktop": "node scripts/build-desktop.mjs",
-    "dist:win": "npm run build:desktop && electron-builder --win nsis --x64",
+    "dist:win": "npm run build:desktop && electron-builder --win nsis --x64 --publish never",
     "dist:win:dir": "npm run build:desktop && electron-builder --win dir --x64"
   },
   "dependencies": {
